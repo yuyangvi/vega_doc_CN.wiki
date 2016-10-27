@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **文档**
 
-__Vega__ 是一种 _可视化语法_: 一种描述和创建可视化的声明格式. 与其相比, 现有的其他语法 ([Wilkinson的Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC), [Wickham的 ggplot2](http://ggplot2.org/) [Tableau的 VizQL](http://www.tableausoftware.com/products/technology), 和 [Vega-Lite](https://github.com/vega/vega-lite)) 专注于快速生成图表支持分析. 然而, 快速规范的系统也限制了用户的决定，给创建可视化图表增加了限制了. Vega 是更底层, 使你有机会更细致的掌控可视化设计. Vega的可视化模型设计密切的受到了 [Protovis](http://protovis.org) 、 [D3](http://d3js.org) 以及斯坦福大学、华盛顿大学的 [研究](http://idl.cs.washington.edu).
+__Vega__ 是一种 _可视化语法_: 一种描述和创建可视化的声明格式. 现存的其他可视化语法 ([Wilkinson的Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC)， [Wickham的 ggplot2](http://ggplot2.org/)， [Tableau的 VizQL](http://www.tableausoftware.com/products/technology)和 [Vega-Lite](https://github.com/vega/vega-lite)) 更专注于快速生成图表支持分析.然而, 快速规范的系统也限制了用户的决定，限制了创建可视化图表. Vega比前者更底层一些, 使你有机会更细致的掌控可视化设计. Vega的可视化模型设计密切的受到了 [Protovis](http://protovis.org) 、 [D3](http://d3js.org) 以及斯坦福大学、华盛顿大学的 [研究](http://idl.cs.washington.edu).
 
  Vega说明只是一个描述交互可视化的JSON对象。声明描述了数据集的使用, 标尺转换和算法工具, 轴和图例, 视觉暗示 (矩形, 线段, 形状等等) 属性可能由数据决定, 通过响应交互改变可视化展现的标记和断言.  Vega 声明 可以以文件格式去自定义可视化.声明也可以动态的取得去生成可视化图表, or a specification may be cross-compiled to provide a reusable visualization component, in the form of editable code for a specific visualization framework (such as D3).
 
